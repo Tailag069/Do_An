@@ -1,0 +1,42 @@
+e:\stm32\stm32cubeide_1.9.0\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.10.3-2021.10.win32_1.0.0.202111181127\tools\arm-none-eabi\include\c++\10.3.1\cmath:106:3:constexpr float std::asin(float)	16	static
+e:\stm32\stm32cubeide_1.9.0\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.10.3-2021.10.win32_1.0.0.202111181127\tools\arm-none-eabi\include\c++\10.3.1\cmath:144:3:constexpr float std::atan2(float, float)	16	static
+e:\stm32\stm32cubeide_1.9.0\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.10.3-2021.10.win32_1.0.0.202111181127\tools\arm-none-eabi\include\c++\10.3.1\cmath:184:3:constexpr float std::cos(float)	16	static
+e:\stm32\stm32cubeide_1.9.0\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.10.3-2021.10.win32_1.0.0.202111181127\tools\arm-none-eabi\include\c++\10.3.1\cmath:241:3:constexpr float std::fabs(float)	16	static
+e:\stm32\stm32cubeide_1.9.0\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.10.3-2021.10.win32_1.0.0.202111181127\tools\arm-none-eabi\include\c++\10.3.1\cmath:425:3:constexpr float std::sin(float)	16	static
+../Core/Inc/PX4-ECL-master/EKF/utils.hpp:6:24:constexpr float sq(float)	16	static
+../Core/Inc/PX4-ECL-master/EKF/utils.cpp:3:14:matrix::Dcmf taitBryan312ToRotMat(const Vector3f&)	48	static
+../Core/Inc/PX4-ECL-master/EKF/utils.cpp:27:7:float kahanSummation(float, float, float&)	32	static
+../Core/Inc/PX4-ECL-master/EKF/utils.cpp:35:14:matrix::Dcmf quatToInverseRotMat(const Quatf&)	64	static
+../Core/Inc/PX4-ECL-master/EKF/utils.cpp:62:6:bool shouldUse321RotationSequence(const Dcmf&)	24	static
+../Core/Inc/PX4-ECL-master/EKF/utils.cpp:66:7:float getEuler321Yaw(const Quatf&)	32	static
+../Core/Inc/PX4-ECL-master/EKF/utils.cpp:74:7:float getEuler321Yaw(const Dcmf&)	24	static
+../Core/Inc/PX4-ECL-master/EKF/utils.cpp:78:7:float getEuler312Yaw(const Quatf&)	32	static
+../Core/Inc/PX4-ECL-master/EKF/utils.cpp:86:7:float getEuler312Yaw(const Dcmf&)	24	static
+../Core/Inc/PX4-ECL-master/EKF/utils.cpp:90:14:matrix::Dcmf updateEuler321YawInRotMat(float, const Dcmf&)	40	static
+../Core/Inc/PX4-ECL-master/EKF/utils.cpp:96:14:matrix::Dcmf updateEuler312YawInRotMat(float, const Dcmf&)	48	static
+../Core/Inc/PX4-ECL-master/EKF/utils.cpp:103:14:matrix::Dcmf updateYawInRotMat(float, const Dcmf&)	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:66:21:const Type& matrix::Vector<Type, M>::operator()(size_t) const [with Type = float; unsigned int M = 3]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Dcm.hpp:48:2:matrix::Dcm<Type>::Dcm() [with Type = float]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:105:15:Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) [with Type = float; unsigned int M = 3; unsigned int N = 3]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:66:21:const Type& matrix::Vector<Type, M>::operator()(size_t) const [with Type = float; unsigned int M = 4]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:97:21:const Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) const [with Type = float; unsigned int M = 3; unsigned int N = 3]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:29:2:constexpr matrix::Matrix<Type, M, N>::Matrix() [with Type = float; unsigned int M = 3; unsigned int N = 1]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:22:2:constexpr matrix::Vector<Type, M>::Vector() [with Type = float; unsigned int M = 3]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Euler.hpp:115:2:matrix::Euler<Type>::Euler(const matrix::Dcm<Type>&) [with Type = float]	32	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:74:15:Type& matrix::Vector<Type, M>::operator()(size_t) [with Type = float; unsigned int M = 3]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:29:2:constexpr matrix::Matrix<Type, M, N>::Matrix() [with Type = float; unsigned int M = 3; unsigned int N = 3]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SquareMatrix.hpp:22:2:constexpr matrix::SquareMatrix<Type, M>::SquareMatrix() [with Type = float; unsigned int M = 3]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Dcm.hpp:121:2:matrix::Dcm<Type>::Dcm(const matrix::Euler<Type>&) [with Type = float]	56	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector3.hpp:38:2:matrix::Vector3<Type>::Vector3(Type, Type, Type) [with Type = float]	32	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:97:21:const Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) const [with Type = float; unsigned int M = 3; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SquareMatrix.hpp:325:23:matrix::SquareMatrix<Type, M> matrix::eye() [with Type = float; unsigned int M = 3]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:97:21:const Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) const [with Type = float; unsigned int M = 4; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Euler.hpp:164:15:Type& matrix::Euler<Type>::theta() [with Type = float]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Euler.hpp:160:15:Type& matrix::Euler<Type>::phi() [with Type = float]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Euler.hpp:168:15:Type& matrix::Euler<Type>::psi() [with Type = float]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:105:15:Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) [with Type = float; unsigned int M = 3; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Euler.hpp:147:14:Type matrix::Euler<Type>::phi() const [with Type = float]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Euler.hpp:151:14:Type matrix::Euler<Type>::theta() const [with Type = float]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Euler.hpp:155:14:Type matrix::Euler<Type>::psi() const [with Type = float]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:554:7:void matrix::Matrix<Type, M, N>::setIdentity() [with Type = float; unsigned int M = 3; unsigned int N = 3]	32	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:523:7:void matrix::Matrix<Type, M, N>::setZero() [with Type = float; unsigned int M = 3; unsigned int N = 3]	16	static

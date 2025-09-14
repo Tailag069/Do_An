@@ -1,0 +1,10 @@
+../Core/Src/BMP388.cpp:17:1:BMP388::BMP388(I2C_HandleTypeDef*, uint8_t)	24	static
+../Core/Src/BMP388.cpp:20:6:bool BMP388::init()	16	static
+../Core/Src/BMP388.cpp:32:6:void BMP388::readSensor(float&, float&)	40	static
+../Core/Src/BMP388.cpp:44:6:bool BMP388::readCalibrationData()	80	static
+../Core/Src/BMP388.cpp:82:7:float BMP388::compensateTemperature(int32_t)	24	static
+../Core/Src/BMP388.cpp:89:7:float BMP388::compensatePressure(int32_t)	48	static
+../Core/Src/BMP388.cpp:113:9:uint8_t BMP388::read8(uint8_t)	40	static
+../Core/Src/BMP388.cpp:119:10:uint32_t BMP388::read24(uint8_t)	40	static
+../Core/Src/BMP388.cpp:125:6:void BMP388::write8(uint8_t, uint8_t)	32	static
+../Core/Src/BMP388.cpp:129:6:void BMP388::calibrateOffset(int)	40	static

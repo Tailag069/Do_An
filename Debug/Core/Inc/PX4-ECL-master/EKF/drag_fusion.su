@@ -1,0 +1,40 @@
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:29:2:constexpr matrix::Matrix<Type, M, N>::Matrix() [with Type = float; unsigned int M = 3; unsigned int N = 1]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:22:2:constexpr matrix::Vector<Type, M>::Vector() [with Type = float; unsigned int M = 3]	16	static
+../Core/Inc/PX4-ECL-master/EKF/utils.hpp:6:24:constexpr float sq(float)	16	static
+../Core/Inc/PX4-ECL-master/EKF/utils.hpp:44:15:float ecl::powf(float, int)	24	static
+../Core/Inc/PX4-ECL-master/EKF/drag_fusion.cpp:47:6:void Ekf::fuseDrag()	608	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:49:2:matrix::Matrix<Type, M, N>::Matrix(const matrix::Matrix<Type, M, N>&) [with Type = float; unsigned int M = 3; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:66:21:const Type& matrix::Vector<Type, M>::operator()(size_t) const [with Type = float; unsigned int M = 3]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:159:21:matrix::Matrix<Type, M, P> matrix::Matrix<Type, M, N>::operator*(const matrix::Matrix<Type, N, P>&) const [with unsigned int P = 1; Type = float; unsigned int M = 3; unsigned int N = 3]	48	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector3.hpp:28:2:matrix::Vector3<Type>::Vector3(const Matrix31&) [with Type = float]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:97:21:const Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) const [with Type = float; unsigned int M = 24; unsigned int N = 24]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector3.hpp:38:2:matrix::Vector3<Type>::Vector3(Type, Type, Type) [with Type = float]	32	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:74:15:Type& matrix::Vector<Type, M>::operator()(size_t) [with Type = float; unsigned int M = 4]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:74:15:Type& matrix::Vector<Type, M>::operator()(size_t) [with Type = float; unsigned int M = 3]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:74:15:Type& matrix::Vector<Type, M>::operator()(size_t) [with Type = float; unsigned int M = 2]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:105:15:Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) [with Type = float; unsigned int M = 24; unsigned int N = 24]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SparseVector.hpp:109:15:Idxs = {0, 1, 2, 3, 4, 5, 6, 22, 23}]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SparseVector.hpp:109:15:Idxs = {0, 1, 2, 3, 4, 5, 6, 22, 23}]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SparseVector.hpp:109:15:Idxs = {0, 1, 2, 3, 4, 5, 6, 22, 23}]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SparseVector.hpp:109:15:Idxs = {0, 1, 2, 3, 4, 5, 6, 22, 23}]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SparseVector.hpp:109:15:Idxs = {0, 1, 2, 3, 4, 5, 6, 22, 23}]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SparseVector.hpp:109:15:Idxs = {0, 1, 2, 3, 4, 5, 6, 22, 23}]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SparseVector.hpp:109:15:Idxs = {0, 1, 2, 3, 4, 5, 6, 22, 23}]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SparseVector.hpp:109:15:Idxs = {0, 1, 2, 3, 4, 5, 6, 22, 23}]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SparseVector.hpp:109:15:Idxs = {0, 1, 2, 3, 4, 5, 6, 22, 23}]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:74:15:Type& matrix::Vector<Type, M>::operator()(size_t) [with Type = float; unsigned int M = 24]	24	static
+../Core/Inc/PX4-ECL-master/EKF/ekf.h:733:7:Idxs = {0, 1, 2, 3, 4, 5, 6, 22, 23}]	2336	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:97:21:const Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) const [with Type = float; unsigned int M = 3; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:105:15:Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) [with Type = float; unsigned int M = 3; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:97:21:const Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) const [with Type = float; unsigned int M = 3; unsigned int N = 3]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:24:2:matrix::Vector<Type, M>::Vector(const MatrixM1&) [with Type = float; unsigned int M = 3]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:97:21:const Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) const [with Type = float; unsigned int M = 24; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:105:15:Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) [with Type = float; unsigned int M = 4; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:105:15:Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) [with Type = float; unsigned int M = 2; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:105:15:Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) [with Type = float; unsigned int M = 24; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/EKF/ekf.h:704:18:Idxs = {0, 1, 2, 3, 4, 5, 6, 22, 23}]	96	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:277:7:void matrix::Matrix<Type, M, N>::operator-=(const matrix::Matrix<Type, M, N>&) [with Type = float; unsigned int M = 24; unsigned int N = 24]	40	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SparseVector.hpp:76:19:Idxs = {0, 1, 2, 3, 4, 5, 6, 22, 23}]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:66:21:const Type& matrix::Vector<Type, M>::operator()(size_t) const [with Type = float; unsigned int M = 24]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SparseVector.hpp:116:14:Idxs = {0, 1, 2, 3, 4, 5, 6, 22, 23}]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SparseVector.hpp:81:19:Idxs = {0, 1, 2, 3, 4, 5, 6, 22, 23}]	16	static

@@ -1,0 +1,26 @@
+e:\stm32\stm32cubeide_1.9.0\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.10.3-2021.10.win32_1.0.0.202111181127\tools\arm-none-eabi\include\c++\10.3.1\cmath:260:3:constexpr float std::floor(float)	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/helper_functions.hpp:85:14:float matrix::wrap(float, float, float)	24	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:60:6:bool map_projection_initialized(const map_projection_reference_s*)	16	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:65:10:uint64_t map_projection_timestamp(const map_projection_reference_s*)	16	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:71:5:int map_projection_init_timestamped(map_projection_reference_s*, double, double, uint64_t)	40	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:85:5:int map_projection_init(map_projection_reference_s*, double, double)	32	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:90:5:int map_projection_reference(const map_projection_reference_s*, double*, double*)	24	static
+../Core/Inc/PX4-ECL-master/mathlib/math/Limits.hpp:97:13:constexpr T math::radians(T) [with T = double]	16	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:102:5:int map_projection_project(const map_projection_reference_s*, double, double, float*, float*)	112	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:131:5:int map_projection_reproject(const map_projection_reference_s*, float, float, double*, double*)	96	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:159:7:float get_distance_to_next_waypoint(double, double, double, double)	104	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:174:6:void create_waypoint_from_line_and_dist(double, double, double, double, float, double*, double*)	64	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:186:6:void waypoint_from_heading_and_distance(double, double, float, float, double*, double*)	88	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:203:7:float get_bearing_to_next_waypoint(double, double, double, double)	96	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:220:1:void get_vector_to_next_waypoint(double, double, double, double, float*, float*)	88	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:232:1:void get_vector_to_next_waypoint_fast(double, double, double, double, float*, float*)	104	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:247:6:void add_vector_to_global_position(double, double, float, float, double*, double*)	64	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:258:5:int get_distance_to_line(crosstrack_error_s*, double, double, double, double, double, double)	88	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:302:5:int get_distance_to_arc(crosstrack_error_s*, double, double, double, double, float, float, float)	168	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:406:7:float get_distance_to_point_global_wgs84(double, double, float, double, double, float, float*, float*)	144	static
+../Core/Inc/PX4-ECL-master/geo/geo.cpp:430:7:float mavlink_wpm_distance_to_point_local(float, float, float, float, float, float, float*, float*)	56	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/helper_functions.hpp:62:10:Floating matrix::detail::wrap_floating(Floating, Floating, Floating) [with Floating = float]	40	static
+../Core/Inc/PX4-ECL-master/mathlib/math/Limits.hpp:78:15:constexpr _Tp math::constrain(_Tp, _Tp, _Tp) [with _Tp = double]	32	static
+../Core/Inc/PX4-ECL-master/mathlib/math/Limits.hpp:103:13:constexpr T math::degrees(T) [with T = double]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/helper_functions.hpp:136:6:Type matrix::wrap_2pi(Type) [with Type = float]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/helper_functions.hpp:127:6:Type matrix::wrap_pi(Type) [with Type = float]	16	static

@@ -1,0 +1,60 @@
+e:\stm32\stm32cubeide_1.9.0\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.10.3-2021.10.win32_1.0.0.202111181127\tools\arm-none-eabi\include\c++\10.3.1\cmath:463:3:constexpr float std::sqrt(float)	16	static
+e:\stm32\stm32cubeide_1.9.0\stm32cubeide\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.10.3-2021.10.win32_1.0.0.202111181127\tools\arm-none-eabi\include\c++\10.3.1\cmath:611:3:constexpr bool std::isnan(float)	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:29:2:constexpr matrix::Matrix<Type, M, N>::Matrix() [with Type = float; unsigned int M = 3; unsigned int N = 1]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:22:2:constexpr matrix::Vector<Type, M>::Vector() [with Type = float; unsigned int M = 3]	16	static
+../Core/Inc/PX4-ECL-master/EKF/ekf.h:938:7:bool Ekf::isTimedOut(uint64_t, uint64_t) const	32	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:17:7:matrix::Vector<float, 3>& matrix::Vector<float, 3>::operator=(matrix::Vector<float, 3>&&)	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector3.hpp:20:7:matrix::Vector3<float>& matrix::Vector3<float>::operator=(matrix::Vector3<float>&&)	16	static
+../Core/Inc/PX4-ECL-master/EKF/gps_checks.cpp:59:6:virtual bool Ekf::collect_gps(const estimator::gps_message&)	112	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector2.hpp:44:14:matrix::Vector2<float>::Vector2(matrix::Slice<float, 2, 1, P, Q>&) [with unsigned int P = 3; unsigned int Q = 1][inherited from matrix::Vector<float, 2>]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector2.hpp:44:14:matrix::Vector2<float>::Vector2(matrix::ConstSlice<float, 2, 1, P, Q>&) [with unsigned int P = 3; unsigned int Q = 1][inherited from matrix::Vector<float, 2>]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:17:7:matrix::Vector<float, 2>& matrix::Vector<float, 2>::operator=(matrix::Vector<float, 2>&&)	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector2.hpp:17:7:matrix::Vector2<float>& matrix::Vector2<float>::operator=(matrix::Vector2<float>&&)	16	static
+../Core/Inc/PX4-ECL-master/EKF/gps_checks.cpp:155:6:bool Ekf::gps_is_good(const estimator::gps_message&)	296	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:49:2:matrix::Matrix<Type, M, N>::Matrix(const matrix::Matrix<Type, M, N>&) [with Type = float; unsigned int M = 3; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/mathlib/math/Limits.hpp:78:15:constexpr _Tp math::constrain(_Tp, _Tp, _Tp) [with _Tp = float]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:66:21:const Type& matrix::Vector<Type, M>::operator()(size_t) const [with Type = float; unsigned int M = 3]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector3.hpp:28:2:matrix::Vector3<Type>::Vector3(const Matrix31&) [with Type = float]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:66:21:const Type& matrix::Vector<Type, M>::operator()(size_t) const [with Type = float; unsigned int M = 2]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector2.hpp:26:2:matrix::Vector2<Type>::Vector2(const Matrix21&) [with Type = float]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:49:2:matrix::Matrix<Type, M, N>::Matrix(const matrix::Matrix<Type, M, N>&) [with Type = float; unsigned int M = 2; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:313:28:matrix::Matrix<Type, M, N> matrix::Matrix<Type, M, N>::operator/(Type) const [with Type = float; unsigned int M = 3; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector3.hpp:38:2:matrix::Vector3<Type>::Vector3(Type, Type, Type) [with Type = float]	32	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:74:15:Type& matrix::Vector<Type, M>::operator()(size_t) [with Type = float; unsigned int M = 3]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:113:22:matrix::Matrix<Type, M, N>& matrix::Matrix<Type, M, N>::operator=(const matrix::Matrix<Type, M, N>&) [with Type = float; unsigned int M = 3; unsigned int N = 1]	40	static
+../Core/Inc/PX4-ECL-master/mathlib/math/Limits.hpp:97:13:constexpr T math::radians(T) [with T = double]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:709:20:matrix::Matrix<Type, M, N> matrix::operator*(Type, const matrix::Matrix<Type, M, N>&) [with Type = float; unsigned int M = 3; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:874:20:matrix::Matrix<Type, M, N> matrix::constrain(const matrix::Matrix<Type, M, N>&, const matrix::Matrix<Type, M, N>&, const matrix::Matrix<Type, M, N>&) [with Type = float; unsigned int M = 3; unsigned int N = 1]	56	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector3.hpp:84:17:matrix::Vector3<Type> matrix::Vector3<Type>::operator*(Type) const [with Type = float]	40	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector3.hpp:59:17:matrix::Vector3<Type> matrix::Vector3<Type>::operator+(matrix::Vector3<Type>) const [with Type = float]	40	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector3.hpp:104:26:matrix::Slice<Type, 2, 1, 3, 1> matrix::Vector3<Type>::xy() [with Type = float]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:35:2:matrix::Vector<Type, M>::Vector(matrix::Slice<Type, M, 1, P, Q>&) [with unsigned int P = 3; unsigned int Q = 1; Type = float; unsigned int M = 2]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:105:7:Type matrix::Vector<Type, M>::norm() const [with Type = float; unsigned int M = 2]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector3.hpp:99:31:matrix::ConstSlice<Type, 2, 1, 3, 1> matrix::Vector3<Type>::xy() const [with Type = float]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:51:2:matrix::Vector<Type, M>::Vector(matrix::ConstSlice<Type, M, 1, P, Q>&) [with unsigned int P = 3; unsigned int Q = 1; Type = float; unsigned int M = 2]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:853:20:matrix::Matrix<Type, M, N> matrix::constrain(const matrix::Matrix<Type, M, N>&, Type, Type) [with Type = float; unsigned int M = 2; unsigned int N = 1]	48	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector2.hpp:88:10:matrix::Vector2<Type> matrix::Vector2<Type>::operator*(Type) const [with Type = float]	32	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector2.hpp:63:10:matrix::Vector2<Type> matrix::Vector2<Type>::operator+(matrix::Vector2<Type>) const [with Type = float]	32	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:113:22:matrix::Matrix<Type, M, N>& matrix::Matrix<Type, M, N>::operator=(const matrix::Matrix<Type, M, N>&) [with Type = float; unsigned int M = 2; unsigned int N = 1]	40	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:97:21:const Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) const [with Type = float; unsigned int M = 3; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:105:15:Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) [with Type = float; unsigned int M = 3; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:24:2:matrix::Vector<Type, M>::Vector(const MatrixM1&) [with Type = float; unsigned int M = 3]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:97:21:const Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) const [with Type = float; unsigned int M = 2; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:24:2:matrix::Vector<Type, M>::Vector(const MatrixM1&) [with Type = float; unsigned int M = 2]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:299:21:matrix::Matrix<Type, M, N> matrix::Matrix<Type, M, N>::operator*(Type) const [with Type = float; unsigned int M = 3; unsigned int N = 1]	48	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:770:6:Type matrix::typeFunction::constrain(Type, Type, Type) [with Type = float]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:223:21:matrix::Matrix<Type, M, N> matrix::Matrix<Type, M, N>::operator+(const matrix::Matrix<Type, M, N>&) const [with Type = float; unsigned int M = 3; unsigned int N = 1]	48	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Slice.hpp:30:2:matrix::SliceT<MatrixT, Type, P, Q, M, N>::SliceT(size_t, size_t, MatrixT*) [with MatrixT = matrix::Matrix<float, 3, 1>; Type = float; unsigned int P = 2; unsigned int Q = 1; unsigned int M = 3; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:69:2:matrix::Matrix<Type, M, N>::Matrix(matrix::Slice<Type, M, N, P, Q>&) [with unsigned int P = 3; unsigned int Q = 1; Type = float; unsigned int M = 2; unsigned int N = 1]	40	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:82:7:Type matrix::Vector<Type, M>::dot(const MatrixM1&) const [with Type = float; unsigned int M = 2]	40	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Slice.hpp:30:2:matrix::SliceT<MatrixT, Type, P, Q, M, N>::SliceT(size_t, size_t, MatrixT*) [with MatrixT = const matrix::Matrix<float, 3, 1>; Type = float; unsigned int P = 2; unsigned int Q = 1; unsigned int M = 3; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:81:2:matrix::Matrix<Type, M, N>::Matrix(matrix::ConstSlice<Type, M, N, P, Q>&) [with unsigned int P = 3; unsigned int Q = 1; Type = float; unsigned int M = 2; unsigned int N = 1]	40	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:549:14:void matrix::Matrix<Type, M, N>::setNaN() [with Type = float; unsigned int M = 2; unsigned int N = 1]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:105:15:Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) [with Type = float; unsigned int M = 2; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:299:21:matrix::Matrix<Type, M, N> matrix::Matrix<Type, M, N>::operator*(Type) const [with Type = float; unsigned int M = 2; unsigned int N = 1]	48	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:223:21:matrix::Matrix<Type, M, N> matrix::Matrix<Type, M, N>::operator+(const matrix::Matrix<Type, M, N>&) const [with Type = float; unsigned int M = 2; unsigned int N = 1]	48	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:732:6:Type matrix::typeFunction::min(Type, Type) [with Type = float]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:751:6:Type matrix::typeFunction::max(Type, Type) [with Type = float]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Slice.hpp:43:14:const Type& matrix::SliceT<MatrixT, Type, P, Q, M, N>::operator()(size_t, size_t) const [with MatrixT = matrix::Matrix<float, 3, 1>; Type = float; unsigned int P = 2; unsigned int Q = 1; unsigned int M = 3; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Slice.hpp:43:14:const Type& matrix::SliceT<MatrixT, Type, P, Q, M, N>::operator()(size_t, size_t) const [with MatrixT = const matrix::Matrix<float, 3, 1>; Type = float; unsigned int P = 2; unsigned int Q = 1; unsigned int M = 3; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:533:7:void matrix::Matrix<Type, M, N>::setAll(Type) [with Type = float; unsigned int M = 2; unsigned int N = 1]	32	static

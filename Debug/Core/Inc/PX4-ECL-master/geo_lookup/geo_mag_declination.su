@@ -1,0 +1,10 @@
+../Core/Inc/PX4-ECL-master/geo_lookup/geo_mag_declination.cpp:56:27:constexpr unsigned int get_lookup_table_index(float*, float, float)	24	static
+../Core/Inc/PX4-ECL-master/geo_lookup/geo_mag_declination.cpp:69:24:constexpr float get_table_data(float, float, const int16_t (*)[37])	72	static
+../Core/Inc/PX4-ECL-master/geo_lookup/geo_mag_declination.cpp:104:7:float get_mag_declination_radians(float, float)	16	static
+../Core/Inc/PX4-ECL-master/geo_lookup/geo_mag_declination.cpp:108:7:float get_mag_declination_degrees(float, float)	16	static
+../Core/Inc/PX4-ECL-master/geo_lookup/geo_mag_declination.cpp:112:7:float get_mag_inclination_radians(float, float)	16	static
+../Core/Inc/PX4-ECL-master/geo_lookup/geo_mag_declination.cpp:116:7:float get_mag_inclination_degrees(float, float)	16	static
+../Core/Inc/PX4-ECL-master/geo_lookup/geo_mag_declination.cpp:120:7:float get_mag_strength_gauss(float, float)	16	static
+../Core/Inc/PX4-ECL-master/geo_lookup/geo_mag_declination.cpp:125:7:float get_mag_strength_tesla(float, float)	16	static
+../Core/Inc/PX4-ECL-master/mathlib/math/Limits.hpp:78:15:constexpr _Tp math::constrain(_Tp, _Tp, _Tp) [with _Tp = float]	24	static
+../Core/Inc/PX4-ECL-master/mathlib/math/Limits.hpp:103:13:constexpr T math::degrees(T) [with T = float]	16	static

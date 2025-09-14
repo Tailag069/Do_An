@@ -1,0 +1,19 @@
+../Core/Src/GPS.cpp:11:1:GPS_M8N::GPS_M8N(UART_HandleTypeDef*)	16	static
+../Core/Src/GPS.cpp:17:6:void GPS_M8N::configureGPS()	40	static
+../Core/Src/GPS.cpp:31:6:void GPS_M8N::pushByte(uint8_t)	24	static
+../Core/Src/GPS.cpp:52:6:bool GPS_M8N::parseUBX(const uint8_t*, uint16_t)	48	static
+../Core/Src/GPS.cpp:95:6:bool GPS_M8N::isDataValid()	16	static
+../Core/Src/GPS.cpp:96:9:int32_t GPS_M8N::getLatitude()	16	static
+../Core/Src/GPS.cpp:97:9:int32_t GPS_M8N::getLongitude()	16	static
+../Core/Src/GPS.cpp:98:9:int32_t GPS_M8N::getAltitude()	16	static
+../Core/Src/GPS.cpp:99:9:int32_t GPS_M8N::getAltitudeEllipsoid()	16	static
+../Core/Src/GPS.cpp:100:6:void GPS_M8N::getVelocityNED(int32_t*)	16	static
+../Core/Src/GPS.cpp:105:9:uint8_t GPS_M8N::getFixType()	16	static
+../Core/Src/GPS.cpp:106:9:uint8_t GPS_M8N::getSatellitesUsed()	16	static
+../Core/Src/GPS.cpp:107:7:float GPS_M8N::getSpeedVariance()	16	static
+../Core/Src/GPS.cpp:108:7:float GPS_M8N::getCourseVariance()	16	static
+../Core/Src/GPS.cpp:109:10:uint32_t GPS_M8N::getEPH()	16	static
+../Core/Src/GPS.cpp:110:10:uint32_t GPS_M8N::getEPV()	16	static
+../Core/Src/GPS.cpp:111:7:float GPS_M8N::getHeading()	16	static
+../Core/Src/GPS.cpp:112:7:float GPS_M8N::getHeadingAccuracy()	16	static
+../Core/Src/GPS.cpp:113:10:uint32_t GPS_M8N::getTimestamp()	16	static

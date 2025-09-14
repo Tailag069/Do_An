@@ -1,0 +1,112 @@
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:29:2:constexpr matrix::Matrix<Type, M, N>::Matrix() [with Type = float; unsigned int M = 3; unsigned int N = 1]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:22:2:constexpr matrix::Vector<Type, M>::Vector() [with Type = float; unsigned int M = 3]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector3.hpp:26:2:constexpr matrix::Vector3<Type>::Vector3() [with Type = float]	16	static
+../Core/Inc/PX4-ECL-master/EKF/Sensor.hpp:54:10:estimator::sensor::Sensor::~Sensor()	16	static
+../Core/Inc/PX4-ECL-master/EKF/Sensor.hpp:54:10:virtual estimator::sensor::Sensor::~Sensor()	16	static
+../Core/Inc/PX4-ECL-master/EKF/Sensor.hpp:61:15:virtual void estimator::sensor::Sensor::runChecks()	16	static
+../Core/Inc/PX4-ECL-master/EKF/sensor_range_finder.hpp:58:7:virtual bool estimator::sensor::SensorRangeFinder::isHealthy() const	16	static
+../Core/Inc/PX4-ECL-master/EKF/sensor_range_finder.hpp:59:7:virtual bool estimator::sensor::SensorRangeFinder::isDataHealthy() const	16	static
+../Core/Inc/PX4-ECL-master/EKF/sensor_range_finder.hpp:60:7:virtual bool estimator::sensor::SensorRangeFinder::isRegularlySendingData() const	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:29:2:constexpr matrix::Matrix<Type, M, N>::Matrix() [with Type = float; unsigned int M = 2; unsigned int N = 1]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:22:2:constexpr matrix::Vector<Type, M>::Vector() [with Type = float; unsigned int M = 2]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector2.hpp:24:2:constexpr matrix::Vector2<Type>::Vector2() [with Type = float]	16	static
+../Core/Inc/PX4-ECL-master/EKF/Sensor.hpp:51:7:constexpr estimator::sensor::Sensor::Sensor()	16	static
+../Core/Inc/PX4-ECL-master/EKF/sensor_range_finder.hpp:54:2:constexpr estimator::sensor::SensorRangeFinder::SensorRangeFinder()	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:29:2:constexpr matrix::Matrix<Type, M, N>::Matrix() [with Type = float; unsigned int M = 3; unsigned int N = 3]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SquareMatrix.hpp:22:2:constexpr matrix::SquareMatrix<Type, M>::SquareMatrix() [with Type = float; unsigned int M = 3]	16	static
+../Core/Inc/PX4-ECL-master/EKF/estimator_interface.h:174:23:const Quatf& EstimatorInterface::getQuaternion() const	16	static
+../Core/Inc/PX4-ECL-master/EKF/estimator_interface.h:210:50:const estimator::filter_control_status_u::<unnamed struct>& EstimatorInterface::control_status_flags() const	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:29:2:constexpr matrix::Matrix<Type, M, N>::Matrix() [with Type = float; unsigned int M = 2; unsigned int N = 2]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SquareMatrix.hpp:22:2:constexpr matrix::SquareMatrix<Type, M>::SquareMatrix() [with Type = float; unsigned int M = 2]	16	static
+../Core/Inc/PX4-ECL-master/EKF/ekf.h:292:7:void Ekf::set_min_required_gps_health_time(uint32_t)	16	static
+../Core/Inc/ekf2.h:49:9:constexpr EKF2::CalibrationData::CalibrationData()	16	static
+../Core/Inc/PX4-ECL-master/AlphaFilter/AlphaFilter.hpp:51:2:constexpr AlphaFilter<T>::AlphaFilter() [with T = float]	16	static
+../Core/Inc/PX4-ECL-master/EKF/common.h:215:8:constexpr estimator::parameters::parameters()	16	static
+../Core/Inc/PX4-ECL-master/EKF/estimator_interface.h:251:2:EstimatorInterface::EstimatorInterface()	16	static
+../Core/Inc/PX4-ECL-master/EKF/estimator_interface.h:252:10:EstimatorInterface::~EstimatorInterface()	16	static
+../Core/Inc/PX4-ECL-master/EKF/estimator_interface.h:252:10:virtual EstimatorInterface::~EstimatorInterface()	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:29:2:constexpr matrix::Matrix<Type, M, N>::Matrix() [with Type = float; unsigned int M = 24; unsigned int N = 24]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SquareMatrix.hpp:22:2:constexpr matrix::SquareMatrix<Type, M>::SquareMatrix() [with Type = float; unsigned int M = 24]	16	static
+../Core/Inc/PX4-ECL-master/EKF/ekf.h:60:2:Ekf::Ekf()	16	static
+../Core/Src/ekf2.cpp:19:1:EKF2::EKF2()	40	static
+../Core/Src/ekf2.cpp:31:1:EKF2::~EKF2()	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:17:7:matrix::Vector<float, 4>::Vector(const matrix::Vector<float, 4>&)	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector4.hpp:50:7:matrix::Vector4<float>::Vector4(const matrix::Vector4<float>&)	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Quaternion.hpp:52:7:matrix::Quaternion<float>::Quaternion(const matrix::Quaternion<float>&)	16	static
+../Core/Src/ekf2.cpp:35:6:void EKF2::Run()	88	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:17:7:matrix::Vector<float, 3>& matrix::Vector<float, 3>::operator=(const matrix::Vector<float, 3>&)	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector3.hpp:20:7:matrix::Vector3<float>& matrix::Vector3<float>::operator=(const matrix::Vector3<float>&)	16	static
+../Core/Src/ekf2.cpp:83:6:void EKF2::conv_imu_sample()	72	static
+../Core/Src/ekf2.cpp:100:6:void EKF2::UpdateMagSample(ekf2_timestamps_s&)	40	static
+../Core/Inc/PX4-ECL-master/EKF/common.h:120:8:estimator::baroSample::baroSample()	16	static
+../Core/Src/ekf2.cpp:111:6:void EKF2::UpdateBaroSample(ekf2_timestamps_s&)	48	static
+../Core/Src/ekf2.cpp:128:6:void EKF2::UpdateGpsSample(ekf2_timestamps_s&)	88	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:29:2:constexpr matrix::Matrix<Type, M, N>::Matrix() [with Type = float; unsigned int M = 4; unsigned int N = 1]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:22:2:constexpr matrix::Vector<Type, M>::Vector() [with Type = float; unsigned int M = 4]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector4.hpp:55:2:constexpr matrix::Vector4<Type>::Vector4() [with Type = float]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Quaternion.hpp:71:2:matrix::Quaternion<Type>::Quaternion() [with Type = float]	24	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:48:11:RingBuffer<data_type>::RingBuffer(size_t) [with data_type = estimator::imuSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:48:11:RingBuffer<data_type>::RingBuffer(size_t) [with data_type = estimator::outputSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:48:11:RingBuffer<data_type>::RingBuffer(size_t) [with data_type = estimator::outputVert]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Dcm.hpp:48:2:matrix::Dcm<Type>::Dcm() [with Type = float]	16	static
+../Core/Inc/PX4-ECL-master/AlphaFilter/AlphaFilter.hpp:52:11:AlphaFilter<T>::AlphaFilter(float) [with T = matrix::Vector3<float>]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:49:2:matrix::Matrix<Type, M, N>::Matrix(const matrix::Matrix<Type, M, N>&) [with Type = float; unsigned int M = 4; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:50:2:RingBuffer<data_type>::~RingBuffer() [with data_type = estimator::imuSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:50:2:RingBuffer<data_type>::~RingBuffer() [with data_type = estimator::outputSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:50:2:RingBuffer<data_type>::~RingBuffer() [with data_type = estimator::outputVert]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:49:2:RingBuffer<data_type>::RingBuffer() [with data_type = estimator::gpsSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:50:2:RingBuffer<data_type>::~RingBuffer() [with data_type = estimator::gpsSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:49:2:RingBuffer<data_type>::RingBuffer() [with data_type = estimator::magSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:50:2:RingBuffer<data_type>::~RingBuffer() [with data_type = estimator::magSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:49:2:RingBuffer<data_type>::RingBuffer() [with data_type = estimator::baroSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:50:2:RingBuffer<data_type>::~RingBuffer() [with data_type = estimator::baroSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:49:2:RingBuffer<data_type>::RingBuffer() [with data_type = estimator::rangeSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:50:2:RingBuffer<data_type>::~RingBuffer() [with data_type = estimator::rangeSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:49:2:RingBuffer<data_type>::RingBuffer() [with data_type = estimator::airspeedSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:50:2:RingBuffer<data_type>::~RingBuffer() [with data_type = estimator::airspeedSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:49:2:RingBuffer<data_type>::RingBuffer() [with data_type = estimator::flowSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:50:2:RingBuffer<data_type>::~RingBuffer() [with data_type = estimator::flowSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:49:2:RingBuffer<data_type>::RingBuffer() [with data_type = estimator::extVisionSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:50:2:RingBuffer<data_type>::~RingBuffer() [with data_type = estimator::extVisionSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:49:2:RingBuffer<data_type>::RingBuffer() [with data_type = estimator::dragSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:50:2:RingBuffer<data_type>::~RingBuffer() [with data_type = estimator::dragSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:49:2:RingBuffer<data_type>::RingBuffer() [with data_type = estimator::auxVelSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:50:2:RingBuffer<data_type>::~RingBuffer() [with data_type = estimator::auxVelSample]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:113:22:matrix::Matrix<Type, M, N>& matrix::Matrix<Type, M, N>::operator=(const matrix::Matrix<Type, M, N>&) [with Type = float; unsigned int M = 3; unsigned int N = 1]	40	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Vector.hpp:74:15:Type& matrix::Vector<Type, M>::operator()(size_t) [with Type = float; unsigned int M = 4]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:97:21:const Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) const [with Type = float; unsigned int M = 3; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:58:7:bool RingBuffer<data_type>::allocate(uint8_t) [with data_type = estimator::imuSample]	32	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:58:7:bool RingBuffer<data_type>::allocate(uint8_t) [with data_type = estimator::outputSample]	32	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:58:7:bool RingBuffer<data_type>::allocate(uint8_t) [with data_type = estimator::outputVert]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:97:21:const Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) const [with Type = float; unsigned int M = 4; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:105:15:Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) [with Type = float; unsigned int M = 3; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/SquareMatrix.hpp:325:23:matrix::SquareMatrix<Type, M> matrix::eye() [with Type = float; unsigned int M = 3]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:105:15:Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) [with Type = float; unsigned int M = 3; unsigned int N = 3]	24	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:58:7:bool RingBuffer<data_type>::allocate(uint8_t) [with data_type = estimator::gpsSample]	32	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:58:7:bool RingBuffer<data_type>::allocate(uint8_t) [with data_type = estimator::magSample]	24	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:58:7:bool RingBuffer<data_type>::allocate(uint8_t) [with data_type = estimator::baroSample]	24	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:58:7:bool RingBuffer<data_type>::allocate(uint8_t) [with data_type = estimator::rangeSample]	24	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:58:7:bool RingBuffer<data_type>::allocate(uint8_t) [with data_type = estimator::airspeedSample]	24	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:58:7:bool RingBuffer<data_type>::allocate(uint8_t) [with data_type = estimator::flowSample]	32	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:58:7:bool RingBuffer<data_type>::allocate(uint8_t) [with data_type = estimator::extVisionSample]	32	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:58:7:bool RingBuffer<data_type>::allocate(uint8_t) [with data_type = estimator::dragSample]	24	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:58:7:bool RingBuffer<data_type>::allocate(uint8_t) [with data_type = estimator::auxVelSample]	32	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:105:15:Type& matrix::Matrix<Type, M, N>::operator()(size_t, size_t) [with Type = float; unsigned int M = 4; unsigned int N = 1]	24	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:89:7:bool RingBuffer<data_type>::valid() const [with data_type = estimator::imuSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:89:7:bool RingBuffer<data_type>::valid() const [with data_type = estimator::outputSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:89:7:bool RingBuffer<data_type>::valid() const [with data_type = estimator::outputVert]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:554:7:void matrix::Matrix<Type, M, N>::setIdentity() [with Type = float; unsigned int M = 3; unsigned int N = 3]	32	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:89:7:bool RingBuffer<data_type>::valid() const [with data_type = estimator::gpsSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:89:7:bool RingBuffer<data_type>::valid() const [with data_type = estimator::magSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:89:7:bool RingBuffer<data_type>::valid() const [with data_type = estimator::baroSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:89:7:bool RingBuffer<data_type>::valid() const [with data_type = estimator::rangeSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:89:7:bool RingBuffer<data_type>::valid() const [with data_type = estimator::airspeedSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:89:7:bool RingBuffer<data_type>::valid() const [with data_type = estimator::flowSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:89:7:bool RingBuffer<data_type>::valid() const [with data_type = estimator::extVisionSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:89:7:bool RingBuffer<data_type>::valid() const [with data_type = estimator::dragSample]	16	static
+../Core/Inc/PX4-ECL-master/EKF/RingBuffer.h:89:7:bool RingBuffer<data_type>::valid() const [with data_type = estimator::auxVelSample]	16	static
+../Core/Inc/PX4-ECL-master/matrix/matrix/Matrix.hpp:523:7:void matrix::Matrix<Type, M, N>::setZero() [with Type = float; unsigned int M = 3; unsigned int N = 3]	16	static
+../Core/Inc/PX4-ECL-master/EKF/sensor_range_finder.hpp:55:2:estimator::sensor::SensorRangeFinder::~SensorRangeFinder()	16	static
+../Core/Inc/PX4-ECL-master/EKF/sensor_range_finder.hpp:55:2:virtual estimator::sensor::SensorRangeFinder::~SensorRangeFinder()	16	static
+../Core/Inc/PX4-ECL-master/EKF/ekf.h:61:10:Ekf::~Ekf()	16	static
+../Core/Inc/PX4-ECL-master/EKF/ekf.h:61:10:virtual Ekf::~Ekf()	16	static
